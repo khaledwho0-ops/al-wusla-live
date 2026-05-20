@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Al-Wusla Maxx</title>
+  <script>
+    window.onerror = function (m, u, l, c, e) {
+      alert("CRASH: " + m + "\nAt: " + u + ":" + l);
+      return false;
+    };
+  </script>
+  <script type="module" crossorigin src="./assets/index-5uFZEKiI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CLZWjm1Q.css">
+</head>
+
+<body>
+  <div id="root">
+    <div
+      style="height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#000;color:#fff;font-family:sans-serif;">
+      <h1>🌙 AL-WUSLA ENGINE</h1>
+      <p>Status: Loading Resources...</p>
+      <p style="color:#f00;margin-top:20px;display:none;" id="error-msg">⚠️ Failed to load Application Bundle. Check
+        your network or zip structure.</p>
+    </div>
+    <script>
+      setTimeout(() => {
+        const msg = document.getElementById('error-msg');
+        if (msg) msg.style.display = 'block';
+      }, 5000);
+    </script>
+  </div>
+</body>
+
+</html>
